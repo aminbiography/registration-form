@@ -1,3 +1,11 @@
+
+<p align="center">    
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-25-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 24">
+  <img src="https://img.shields.io/static/v1?label=Development&amp;message=AI-Assisted&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - AI-Assisted">
+</p> 
+
+---
+
 # Registration Form 
 ## Responsive User Information Collection System
 
